@@ -59,3 +59,7 @@ management:
       show-details: always
     gateway:
         access: read-only
+
+security:
+  jwt:
+    secret-key: ${env.jwt.secret-key}
